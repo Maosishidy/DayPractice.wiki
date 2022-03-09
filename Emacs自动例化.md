@@ -21,6 +21,7 @@
 
 添加例化、自动生成wire、reg、reset、args等
 
+filename.v是待自动例化的文件，里面能包含众多待例化的模块。
 
 
 :!emacs --batch <filename.v> -f verilog-batch-auto
